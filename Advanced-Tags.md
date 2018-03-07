@@ -1,6 +1,3 @@
-Add Advanced Tags field type
-
-## Field Params
 Parameter | Type | Description
 --- | --- | ---
 **parents** | *string* | First level tags ids to show (',' as separator)

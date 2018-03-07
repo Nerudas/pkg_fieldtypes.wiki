@@ -1,0 +1,1 @@
+Add additional field types for jform using the onContentPrepareForm trigger

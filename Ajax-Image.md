@@ -1,3 +1,4 @@
+## Ajax Image Field Params
 ### General
 Parameter | Type | Description
 --- | --- | ---
@@ -18,3 +19,8 @@ Parameter | Type | Description
 --- | --- | ---
 **noimage** | *string* | Path noimage  
 **filename** | *string* | New filename
+
+## Imagefolder Field Params
+Parameter | Type | Description
+--- | --- | ---
+**path** | *string* | Path image folders (etc images/others)

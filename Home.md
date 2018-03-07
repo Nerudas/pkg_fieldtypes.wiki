@@ -9,5 +9,29 @@ Field Types Package is a project internal to Nerudas. We use it as extension on 
 Thank you for your understanding.
 
 ## Package Contents
-### System - Field Types Plugin
+* **System - Field Types Plugin**  
 Add additional field types for jform using the onContentPrepareForm trigger
+
+* **Field Types - Advanced Tags Plugin**  
+Add Advanced Tags field type
+
+* **Field Types - Ajax Alias Plugin**  
+Add Alias field with Ajax check
+
+* **Field Types - Ajax Image Plugin**  
+Add Image filed with ajax upload
+
+* **Field Types - Map Plugin**  
+Add Map filed with ajax upload
+
+* **Field Types - Phones Plugin**  
+Add Multiple phone field type
+
+* **Field Types - Price Plugin**  
+Add Price field type
+
+* **Field Types - Regions Plugin**  
+Add Regions field type
+
+* **Field Types - Social Plugin**  
+Add Social field type
